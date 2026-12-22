@@ -1,51 +1,43 @@
-## Welcome to my GitHub profile! 👋
+## Hi, I'm Antoine Chenevier 👋
 
-I'm Antoine Chenevier, a passionate computer science student currently pursuing my engineering degree at ESIREM and working as a DevOps intern at Infosys.
+**DevOps Engineer | Kubernetes | Cloud & Observability**
 
-- 🌱 I’m currently immersed in the world of **DevOps** and **Cloud Computing** while also exploring the fascinating realms of **Python** and **Machine Learning**.
-- 📫 Feel free to reach out: [antoine.chenevier01@gmail.com](mailto:antoine.chenevier01@gmail.com)
-- 🧑‍🎓 You can visit my Portfolio at https://antoine-chenevier.tech
+DevOps engineer at **Alstom**, working on platform and infrastructure services supporting real-time diagnostic and maintenance of railway signaling systems.
 
-### About Me:
+My work combines on-premises infrastructure and Azure cloud services, with a strong focus on Kubernetes operations, application delivery, observability, data platforms, and system reliability.
 
-I'm on a journey of continuous learning and exploration in the field of computer science. Here are some aspects of my technical toolbox:
+- 📍 France
+- 📫 [antoine.chenevier01@gmail.com](mailto:antoine.chenevier01@gmail.com)
+- 🌐 [CV / Portfolio](https://antoine-chenevier.vercel.app)
 
-### Languages and Tools:
+### Experience
 
-<img align="left" alt="MySQL" width="35px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png" />
-<img align="left" alt="Visual Studio Code" width="35px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" />
-<img align="left" alt="Terminal" width="35px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/terminal/terminal.png" />
+**DevOps Engineer — Alstom**
 
-<p align="left">
-  <a href="https://www.java.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/>
-  </a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-  </a>
-  <a href="https://www.ansible.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ansible/ansible-original.svg" alt="ansible" width="40" height="40"/>
-  </a>
-  <a href="https://www.docker.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="docker" width="40" height="40"/>
-  </a>
-  <a href="https://kubernetes.io" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-plain.svg" alt="kubernetes" width="40" height="40"/>
-  </a>
-  <a href="https://github.com/features/actions" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="github actions" width="40" height="40"/>
-  </a>
-  <a href="https://git-scm.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" width="40" height="40"/>
-  </a>
-  <a href="https://gcc.gnu.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/>
-  </a>
-  <a href="https://isocpp.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/>
-  </a>
-</p>
+- Operate and automate Kubernetes platforms for railway signaling diagnostic and maintenance applications.
+- Deploy and manage applications with Helm and Argo CD, using GitOps practices.
+- Support real-time observability and diagnostics with Elastic Stack components.
+- Operate data pipelines and event-driven workloads with Apache Kafka.
+- Deploy and manage PostgreSQL databases across on-premises and Azure environments.
+- Automate infrastructure and operational tasks for reliable, repeatable environments.
+- Collaborate with application, infrastructure, and operational teams in a critical railway environment.
 
-<br clear="left"/>
+### Core Skills
+
+**Platform & Cloud**
+
+`Kubernetes` `Docker` `Azure` `On-premises infrastructure` `Linux`
+
+**Delivery & Automation**
+
+`Helm` `Argo CD` `GitOps` `Git` `GitHub Actions` `Ansible`
+
+**Data & Observability**
+
+`Apache Kafka` `Elastic Stack` `PostgreSQL` `Real-time diagnostics` `Monitoring`
+
+**Development**
+
+`Python` `Java` `C` `C++` `MySQL`
 
 
